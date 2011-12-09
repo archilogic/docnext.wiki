@@ -32,7 +32,7 @@ TOCELEM
 
 ---
 
-h3. イメージビューのメタ情報
+### イメージビューのメタ情報
 
 例) http://somedomain.com/docnext/dispatch/static/2/image/image.json
 [結果]
