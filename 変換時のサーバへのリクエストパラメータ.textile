@@ -1,0 +1,5 @@
+h1. 変換時のサーバへのリクエストパラメータ
+
+* /admin/invokeBatch
+|パラメータ名|形式|デフォルト値|挙動|
+|isWebp|真偽値 (true, false)|false|trueならばテクスチャの画像形式をwebpとする。(サムネイルは常にjpeg)|
