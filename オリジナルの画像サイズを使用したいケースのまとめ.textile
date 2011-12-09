@@ -1,0 +1,19 @@
+h1. オリジナルの画像サイズを使用したいケースのまとめ
+
+h3. A. 最大倍率時のwidthを512の倍数にする
+
+# isUseActualSize = false
+# width=origWidth, height=origHeight とする(比率のみが重要)
+# width = 512*2^maxLevel となるようにmaxLevelを設定する
+# ダウンロード時の負荷を考慮して、maxNumberOfLevelを設定する (負荷を考慮しない場合は、((maxNumberOfLevel-1) >= maxLevel)となる)
+
+---
+
+---
+
+h3. B. 最大倍率時のwidthを誌面オリジナル画像サイズにする
+
+# isUseActualSize = true
+# width=origWidth, height=origHeight とする (絶対値が重要)
+# origWidth < 512*2^maxLevel  となる最小のmaxLevelを設定する (orgWidth==512*2^maxLevel となるケースの動作確認はしていないので、そのケースではisUseActual = false 扱いにするのが無難)
+# ダウンロード時の負荷を考慮して、maxNumberOfLevelを設定する。
