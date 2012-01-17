@@ -1,4 +1,4 @@
-*welcome to docnext specification wiki.*
+*welcome to docnext wiki.*
 
 docnextプロジェクトはPDFや、Officeファイル等をデータソースにコンテンツ配信サーバーから、各モバイルビューアまでを包括した電子書籍プラットフォームのプロジェクトです。
 
