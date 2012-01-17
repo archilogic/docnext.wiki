@@ -7,3 +7,12 @@
 [メディアファイルのサポート](https://github.com/archilogic/docnext/wiki/Mediafilesupport)<BR/>
 [変換時のサーバへのリクエストパラメータ](https://github.com/archilogic/docnext/wiki/%E5%A4%89%E6%8F%9B%E6%99%82%E3%81%AE%E3%82%B5%E3%83%BC%E3%83%90%E3%81%B8%E3%81%AE%E3%83%AA%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88%E3%83%91%E3%83%A9%E3%83%A1%E3%83%BC%E3%82%BF)<BR>
 [docnextファイル構造](https://github.com/archilogic/docnext/blob/public/Resources/docnext_data_structure_static_rev3.png)
+
+
+紹介漫画
+!https://github.com/archilogic/docnext/blob/public/Resources/introduce-1.png(manga1)!
+!https://github.com/archilogic/docnext/blob/public/Resources/introduce-2.png(manga2)!
+!https://github.com/archilogic/docnext/blob/public/Resources/introduce-3.png(manga3)!
+!https://github.com/archilogic/docnext/blob/public/Resources/introduce-4.png(manga4)!
+!https://github.com/archilogic/docnext/blob/public/Resources/introduce-5.png(manga5)!
+!https://github.com/archilogic/docnext/blob/public/Resources/introduce-6.png(manga6)!
