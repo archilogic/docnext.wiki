@@ -9,7 +9,7 @@ iOS ビューア
 Android ビューア
 Flash ビューア
 HTML5　ビューア（現在準備中）
-各プラットフォームで閲覧が出来ます。
+各プラットフォームでコンテンツの閲覧が出来ます。
 
 "Json フォーマット意味定義":https://github.com/archilogic/docnext/wiki/jsonmeaning<BR/>
 "annotationのフォーマット覚書":https://github.com/archilogic/docnext/wiki/annotationformat<BR/>
