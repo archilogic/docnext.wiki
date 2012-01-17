@@ -1,15 +1,15 @@
 *welcome to docnext wiki.*
 
-docnextプロジェクトはPDFや、Officeファイル等をデータソースにコンテンツ配信サーバーから、各モバイルビューアまでを包括した電子書籍プラットフォームのプロジェクトです。
+docnextプロジェクトはPDFや、MS-Officeファイル等をデータソースにコンテンツ配信サーバーから、各モバイルビューアまでを包括した電子書籍プラットフォームのプロジェクトです。
 
 コンバーター
 配信サーバー
+
 iOS ビューア
 Android ビューア
 Flash ビューア
 HTML5　ビューア（現在準備中）
-
-1フォーマットで、各プラットフォームで閲覧が出来ます。
+各プラットフォームで閲覧が出来ます。
 
 "Json フォーマット意味定義":https://github.com/archilogic/docnext/wiki/jsonmeaning<BR/>
 "annotationのフォーマット覚書":https://github.com/archilogic/docnext/wiki/annotationformat<BR/>
