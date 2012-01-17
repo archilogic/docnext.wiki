@@ -11,9 +11,9 @@
 
 紹介漫画
 
-!https://github.com/archilogic/docnext/blob/public/Resources/introduce-1.png!
-!https://github.com/archilogic/docnext/blob/public/Resources/introduce-2.png!
-!https://github.com/archilogic/docnext/blob/public/Resources/introduce-3.png!
-!https://github.com/archilogic/docnext/blob/public/Resources/introduce-4.png!
-!https://github.com/archilogic/docnext/blob/public/Resources/introduce-5.png!
-!https://github.com/archilogic/docnext/blob/public/Resources/introduce-6.png!
+!https://github.com/archilogic/docnext/raw/public/Resources/introduce-1.png!
+!https://github.com/archilogic/docnext/raw/public/Resources/introduce-2.png!
+!https://github.com/archilogic/docnext/raw/public/Resources/introduce-3.png!
+!https://github.com/archilogic/docnext/raw/public/Resources/introduce-4.png!
+!https://github.com/archilogic/docnext/raw/public/Resources/introduce-5.png!
+!https://github.com/archilogic/docnext/raw/public/Resources/introduce-6.png!
