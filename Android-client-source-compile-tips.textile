@@ -4,6 +4,11 @@ Some tip for compiling android client.
 
 First compile "jni library":https://github.com/archilogic/docnext/tree/public/android-client/jni with NDK.
 
+on Eclipse, Project -> properties -> Builders.
+There is NDK Builder, Edit path to actual Android ndk-build location.
+(you need to have gcc, g++ compiler)
+Clean docnext-android project, it will build webp library.
+
 or 
 
 Download from "here":https://github.com/archilogic/docnext/blob/public/Resources/webplibs.tar.gz?raw=true for webp library extract and place at /libs.
