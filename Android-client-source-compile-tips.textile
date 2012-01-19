@@ -6,7 +6,7 @@ First compile "jni library":https://github.com/archilogic/docnext/tree/public/an
 
 or 
 
-Download from here for webp library extract and place at /libs.
+Download from "here":https://github.com/archilogic/docnext/blob/public/Resources/webplibs.tar.gz?raw=true for webp library extract and place at /libs.
 
 
 2.android-client folder contains actual viewer source, but this is library project.
