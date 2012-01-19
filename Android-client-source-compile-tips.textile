@@ -1,0 +1,17 @@
+Some tip for compiling android client.
+
+1.At android-client source requires "Android NDK.":http://developer.android.com/sdk/ndk/index.html
+
+First compile "jni library":https://github.com/archilogic/docnext/tree/public/android-client/jni with NDK.
+
+or 
+
+Download from here for webp library extract and place at /libs.
+
+
+2.android-client folder contains actual viewer source, but this is library project.
+
+To run this viewer need ordinary Android project to run viewer
+
+"AndroidIntegratedMock":https://github.com/archilogic/docnext/tree/public/AndroidIntegratedMock folder is example of android-client library integrated android project.
+
