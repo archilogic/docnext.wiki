@@ -1,3 +1,4 @@
+<pre>
 docnext install on CentOS 6.2 
 
 batchTargetDir=/usr/share/tomcat6/docnext/batchTarget/
@@ -63,4 +64,4 @@ access to http://localhost:8080/docnext/
 move file to /usr/share/tomcat6/docnext/batchTarget
 #wget -t 1 http://localhost:8080/docnext/dispatch/admin/invokeBatch?isWebp=false&preserveAspect=false
 
-
+</pre>
