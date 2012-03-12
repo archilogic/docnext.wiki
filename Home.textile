@@ -19,7 +19,7 @@ HTML5　ビューア（現在準備中）
 "変換時のサーバへのリクエストパラメータ":https://github.com/archilogic/docnext/wiki/%E5%A4%89%E6%8F%9B%E6%99%82%E3%81%AE%E3%82%B5%E3%83%BC%E3%83%90%E3%81%B8%E3%81%AE%E3%83%AA%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88%E3%83%91%E3%83%A9%E3%83%A1%E3%83%BC%E3%82%BF
 "docnextファイルフォーマット":https://github.com/archilogic/docnext/blob/public/Resources/docnext_data_structure_st)rev3.png
 "Android ViewerコンパイルのTip":https://github.com/archilogic/docnext/wiki/Android-client-source-compile-tips
-"サーバー設定メモ":https://github.com/archilogic/docnext/wiki/%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E8%A8%AD%E5%AE%9A%E3%83%A1%E3%83%A2
+"サーバー設定メモ(Fedora)":https://github.com/archilogic/docnext/wiki/%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E8%A8%AD%E5%AE%9A%E3%83%A1%E3%83%A2%28Fedora%29
 "config.tomcat.propertiesサンプル":https://github.com/archilogic/docnext/wiki/config.tomcat.properties-%E3%82%B5%E3%83%B3%E3%83%97%E3%83%AB
 
 紹介漫画
