@@ -1,0 +1,66 @@
+docnext install on CentOS 6.2 
+
+batchTargetDir=/usr/share/tomcat6/docnext/batchTarget/
+batchCompleteDir=/usr/share/tomcat6/docnext/batchComplete/
+repository=/usr/share/tomcat6/docnext/repository
+
+==
+#yum check-update
+#yum update
+
+[java 1.6.0]
+#yum -y install java-1.6.0-openjdk
+
+[tomcat6]
+#yum -y install tomcat6 tomcat6-webapps tomcat6-admin-webapps
+
+edit /etc/tomcat/tomcat-users.xml
+<tomcat-users>
+  <role rolename="manager" />
+  <user username="admin" password="＊＊＊＊＊＊＊＊" roles="manager" />
+</tomcat-users>
+
+#/etc/init.d/tomcat6 restart
+admin = http://localhost:8080/manager/html
+#chkconfig tomcat6 on
+
+[mysql server]
+#yum -y install mysql-server
+
+edit /etc/my.cnf 
+[mysqld]
+character-set-server = utf8 
+
+#mysqladmin password newpassword -u root -p
+#mysql
+> create database docnext;
+> use docnext;
+> CREATE TABLE Document ( 
+id bigint(20) NOT NULL AUTO_INCREMENT,
+json longtext NOT NULL,
+processing bit(1) NOT NULL,
+PRIMARY KEY (id) ) ENGINE=InnoDB DEFAULT CHARSET=utf8;
+> exit
+#chkconfig mysqld on
+
+[imlib2]
+#yum -y install ImageMagic imlib2 imlib2-devel
+#cd /docnext/path/to/native
+#make
+#mkdir /usr/share/tomcat6/docnext/
+#cp ./dnconv /usr/share/tomcat6/docnext/
+
+[docnext]
+#mkdir /usr/share/tomcat6/docnext/repository /usr/share/tomcat6/docnext/batchTarget /usr/share/tomcat6/docnext/batchComplete
+#chown tomcat:tomcat /usr/share/tomcat6/docnext/*
+
+[server run]
+#/etc/init.d/tomcat6 stop
+#/etc/init.d/tomcat6 start
+access to http://localhost:8080/docnext/
+
+[convert]
+move file to /usr/share/tomcat6/docnext/batchTarget
+#wget -t 1 http://localhost:8080/docnext/dispatch/admin/invokeBatch?isWebp=false&preserveAspect=false
+
+
