@@ -23,4 +23,4 @@ provider 配信タイプ
 対応している動画 mp4
 
 モバイル向け動画の参考
-http://goo.gl/lB3hF
+"http://goo.gl/lB3hF":http://goo.gl/lB3hF
