@@ -1,7 +1,7 @@
 h1. メディアファイルのサポート
 
 アノテーションの一種として扱う。
-<pre>
+<code>
 
 [
 {"region":{"height":0.249,"width":0.466,"x":0.022,"y":0.757},
@@ -9,7 +9,7 @@ h1. メディアファイルのサポート
 "useDRM":false,"action":"Movie","provider":"custom"}}
 ]
 
-</pre>
+</code>
 
 region  位置情報
 height 　範囲の大きさ高さ 0-1 
