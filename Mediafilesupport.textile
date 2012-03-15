@@ -2,7 +2,9 @@ h1. メディアファイルのサポート
 
 アノテーションの一種として扱う。
 <pre>
-[{"region":{"height":0.249,"width":0.466,"x":0.022,"y":0.757},"action":{"target":"http://hoge.com/book/sample.mp4","protocol":"progressive","useDRM":false,"action":"Movie","provider":"custom"}}]
+[{"region":{"height":0.249,"width":0.466,"x":0.022,"y":0.757},
+"action":{"target":"http://hoge.com/book/sample.mp4","protocol":"progressive",
+"useDRM":false,"action":"Movie","provider":"custom"}}]
 </pre>
 
 region  位置情報
