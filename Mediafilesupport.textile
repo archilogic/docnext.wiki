@@ -1,92 +1,24 @@
 h1. メディアファイルのサポート
 
-h2. Requirement
-
-* 動画ソースの形式
-
-> # 複数ソース
-> # 動画共有サービス
-
-* 通信方法
-
-> # A)ダウンロードしてから再生
-> # B) Progressive streaming (一つの動画ファイルをダウンロードしながら再生 (ダウンロードされていない部分は待つしかない))
-> # C) Live streaming (数秒単位で分割された動画ファイルをダウンロードしながらつなげて再生 (ユーザが、最初の10秒を見てから最後の10秒にシークする、といった動作が可能))
-
-* DRM
-* 再生コントロール (一時停止、シーク等)
-* Android, iOS, PC Browser がターゲット
-* 埋め込み表示
-* ソースファイルは一つ
-
----
-
-h2. 仕様案
-
-h3. 動画連携用ファイル
-
-{Document Root}/image/movie.json
-<pre class="json">
-[<elem>, <elem>, ...]
-
-<elem> ::= {
-  movieId: '123',
-  page: 45, /* 対象のページ */
-  frame: {x: 0.12, y: 0.23, w: 0.45, h: 0.67}, /* 表示領域 */
-  enableControls: true /* 再生コントロールの表示可否 */
-}
+アノテーションの一種として扱う。
+<pre>
+[{"region":{"height":0.249,"width":0.466,"x":0.022,"y":0.757},"action":{"target":"http://hoge.com/book/sample.mp4","protocol":"progressive","useDRM":false,"action":"Movie","provider":"custom"}}]
 </pre>
 
-(表示領域内で最大となる挙動を想定)
+region  位置情報
+height 　範囲の大きさ高さ 0-1 
+width  　範囲の大きさ幅　0-1
+x  xポジション0-1
+y  yポジション0-1
 
-h3. 動画単体情報ファイル
+action　実行する動き
+target リンク先や、映像のURL
+protocol 通信方法
+useDRM DRMを使うか
+action 実行タイプ
+provider 配信タイプ
 
-{Document Root}/movie/{identifier}.json
-<pre class="json">
-{
-  provider: 'custom', /* 他には'youtube'? などを想定 */
-  target: 'http://example.com/some/movie.mp4', /* providerによって変わってくる */
-  protocol: 'progressive', /* 'pre_download', 'live_streaming' などを想定 */
-  useDRM: true,
-  size: {width: 123, height: 456}
-}
-</pre>
+対応している動画 mp4
 
-(DRMについては、on the flyでユーザIDによって暗号化することができないのならば、どこかに鍵情報を含める必要があります)
-
----
-
-h2. エンコーディング
-
-AndroidとiOSのリファレンスから
-
-* H.264 Baseline Profile, 480 x 360 px, 30 fps, 500 Kbps, AAC-LC, 2 (stereo), 128 Kbps (AndroidのSD(High))
-* H.264 video, up to 768 Kbps, 320 by 240 pixels, 30 frames per second, Baseline Profile up to Level 1.3 with AAC-LC audio up to 160 Kbps, 48 kHz, stereo audio in .m4v, .mp4, and .mov file formats (iOSの最低ライン)
-
-なので
-
-Video: H.264, 30fps, 500Kbps
-Audio: AAC-LC, stereo, 128Kbps
-
-あたりが現実ラインとなりそう。PCではflashで再生か。
-
----
-
-h2.  実現性
-
-動画共有サービスを使用する場合は通信方法やDRM、再生コントロールの表示可否についてはサービスのAPIに制限される
-
-自前でデータをserveする場合、
-
-通信方法A + DRM ON -> 画像ファイルと同様のDRM。再生前のDRMのパフォーマンスが懸念点。ブラウザ対応できるか
-通信方法A + DRM OFF -> ダウンロードしたものを再生。ブラウザ対応できるか
-通信方法B + DRM ON -> 難しそう
-通信方法B + DRM OFF -> ブラウザ対応をどうするか
-通信方法C + DRM ON -> AES-128による暗号化が仕様に含まれている。当然iOSでは問題なし。Androidでは {{fn(3.0から,developer.android.com/guide/appendix/media-formats.html#network)}} 。ブラウザは一部(safariのみ?)対応している模様。共通鍵の受け渡し方法については考慮する必要がありそう
-通信方法C + DRM OFF -> 同上
-
-[追記]
-上述には無い条件ですが、再生したデータの保持期間(見終わったらすぐに消す、など)という観点では、Android, iOSともに挙動が不定です。(記述が発見できませんでした)
-明示的にデータを消す方法も見つからなかったので、キャッシュが永続的に残ることを許容する必要がありそうです。
-
-それとは別に、Android, iOSともに、ローカルに自前のプロキシを立てることでDRMが実現できる可能性に気づきました。(パフォーマンスが心配なので検証しないと微妙ですが)
+モバイル向け動画の参考
+http://goo.gl/lB3hF
