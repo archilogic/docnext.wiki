@@ -45,6 +45,8 @@
 ]
 </pre>
 
+
+## 旧フォーマット
 <pre>
 interface Action {
    }
