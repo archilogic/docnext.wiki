@@ -34,7 +34,7 @@
 			"provider": "custom",
 			"target": "http://www.archilogic.jp/docnext_movie/demo0.mp4",
 			"protocol": "progressive",
-                        "viewType" : "frame" | "embed"
+			"viewType" : "layer" | "embed"
 			"useDRM": false
 		},
 		"region": {
