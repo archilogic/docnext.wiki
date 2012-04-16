@@ -19,6 +19,7 @@
 |toc|TOCELEMの配列|
 |types|0: イメージビューに対応, 1: テキストビューに対応|
 |minVersion|対象ドキュメントを表現するのに必要なビューアの最低バージョン|
+|hasAnnotation|true/false アノテーション（注釈、外部リンク、映像等）を有効にする為のパラメータ|
 
 TOCELEM
 <pre><code class="json">
